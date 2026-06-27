@@ -5,18 +5,15 @@ import api from "../services/api";
 function ProductDetails() {
   const { id } = useParams();
 
-  const [product, setProduct] =
-    useState(null);
+  const [product, setProduct] = useState(null);
 
   useEffect(() => {
     getProduct();
-  }, []);
+  }, [id]);
 
   async function getProduct() {
     try {
-      const response =
-        await api.get(`/products/${id}`);
-
+      const response = await api.get(`/products/${id}`);
       setProduct(response.data);
     } catch (error) {
       console.log(error);
@@ -48,7 +45,7 @@ function ProductDetails() {
       <p>₹ {product.price}</p>
 
       <h3>Rating</h3>
-      <p>{product.rating}</p>
+      <p>⭐ {product.rating}</p>
 
       <h3>Color</h3>
       <p>{product.color}</p>
@@ -59,17 +56,22 @@ function ProductDetails() {
       <h3>Stock</h3>
       <p>{product.stock}</p>
 
-      <h3>Features</h3>
+      {product.features &&
+        product.features.length > 0 && (
+          <>
+            <h3>Features</h3>
 
-      <ul>
-        {product.features.map(
-          (feature, index) => (
-            <li key={index}>
-              {feature}
-            </li>
-          )
+            <ul>
+              {product.features.map(
+                (feature, index) => (
+                  <li key={index}>
+                    {feature}
+                  </li>
+                )
+              )}
+            </ul>
+          </>
         )}
-      </ul>
     </div>
   );
 }

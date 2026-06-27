@@ -1,84 +1,40 @@
 {
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "K Keerthana",
+      "email": "k9104983@gmail.com",
+      "password": "Kavya07@",
+      "id": "A4YNhGkuUSQ"
+    },
+    {
+      "name": "keerthana",
+      "email": "k58035538@gmail.com",
+      "password": "Vtu22886@",
+      "id": "8rYzLRCP9EA"
+    },
+    {
+      "name": "keerthana",
+      "email": "kavya1972@gmail.com",
+      "password": "Vtu22886",
+      "id": "gK3wZ4p4luQ"
+    },
+    {
+      "name": "keerthana",
+      "email": "kavyakeerthana166@gmail.com",
+      "password": "Vtu22886@",
+      "id": "o1NfRBTwYmM"
+    }
+  ],
   "products": [
     {
-      "id": 1,
-      "name": "iPhone 15",
-      "brand": "Apple",
-      "category": "Smartphone",
-      "price": 79999,
-      "rating": 4.8,
-      "stock": 25,
-      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
-      "description": "Latest Apple smartphone with advanced camera and performance.",
-      "color": "Black",
-      "warranty": "1 Year",
-      "features": [
-        "48MP Camera",
-        "Dynamic Island",
-        "A16 Bionic Chip",
-        "USB-C Charging"
-      ]
-    },
-    {
-      "id": 2,
-      "name": "Galaxy S25",
-      "brand": "Samsung",
-      "category": "Smartphone",
-      "price": 69999,
-      "rating": 4.7,
-      "stock": 18,
-      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
-      "description": "Powerful Android flagship smartphone.",
-      "color": "Blue",
-      "warranty": "1 Year",
-      "features": [
-        "120Hz Display",
-        "50MP Camera",
-        "Fast Charging",
-        "Snapdragon Processor"
-      ]
-    },
-    {
-      "id": 3,
-      "name": "MacBook Air M3",
-      "brand": "Apple",
-      "category": "Laptop",
-      "price": 114999,
-      "rating": 4.9,
-      "stock": 10,
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuUf5f7LVTJn3ypoSjXLkh_oHhsm7rYP6UMg&s",
-      "description": "Lightweight laptop powered by Apple M3 chip.",
-      "color": "Silver",
-      "warranty": "1 Year",
-      "features": [
-        "M3 Chip",
-        "18 Hours Battery",
-        "Retina Display",
-        "Fast Performance"
-      ]
-    },
-    {
-      "id": 4,
-      "name": "Sony WH-1000XM5",
-      "brand": "Sony",
-      "category": "Headphones",
-      "price": 29999,
-      "rating": 4.8,
-      "stock": 30,
-      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
-      "description": "Premium wireless noise-cancelling headphones.",
-      "color": "Black",
-      "warranty": "2 Years",
-      "features": [
-        "Noise Cancellation",
-        "30 Hours Battery",
-        "Bluetooth 5.3",
-        "Fast Charging"
-      ]
-    },
-    {
-      "id": 5,
-      "name": "Apple Watch Series 10",
+      "id": "5",
+      "name": "Titan Watch Series 10",
       "brand": "Apple",
       "category": "Smartwatch",
       "price": 45999,
@@ -96,7 +52,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Canon EOS R50",
       "brand": "Canon",
       "category": "Camera",
@@ -107,10 +63,15 @@
       "description": "Mirrorless camera for photography enthusiasts.",
       "color": "Black",
       "warranty": "2 Years",
-      "features": ["24.2MP Sensor", "4K Video", "WiFi", "Dual Pixel AF"]
+      "features": [
+        "24.2MP Sensor",
+        "4K Video",
+        "WiFi",
+        "Dual Pixel AF"
+      ]
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "PlayStation 5",
       "brand": "Sony",
       "category": "Gaming Console",
@@ -129,7 +90,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "iPad Air",
       "brand": "Apple",
       "category": "Tablet",
@@ -146,6 +107,20 @@
         "Apple Pencil Support",
         "USB-C"
       ]
+    },
+    {
+      "name": "Lenovo Yoga",
+      "brand": "Lenovo",
+      "category": "Laptop",
+      "price": "699999",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiZMTBMeP2S3GufTUjdHMbHVf534BgLpBG2g&s",
+      "description": "Lenovo's innovation yoga thinkPad",
+      "color": "Grey",
+      "warranty": "1 Year",
+      "stock": "50",
+      "rating": "5.0",
+      "id": "lJV4ocLeGFo"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
